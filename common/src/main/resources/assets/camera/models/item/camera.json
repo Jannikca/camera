@@ -1,0 +1,7 @@
+{
+}
+  }
+    "layer0": "camera:item/camera"
+  "textures": {
+  "parent": "item/generated",
+
